@@ -34,14 +34,10 @@ Wiring below matches the YAML config (SDA=GPIO8, SCL=GPIO9):
 | **SCL / SCK** | **GPIO9** |
 
 **ESPHome I2C config used:**
-`i2c: { id: i2c_bme, sda: GPIO8, scl: GPIO9, frequency: 100kHz }`
 
 > ⚠️ GPIO8 / GPIO9 are **strapping pins** on some ESP32 variants (incl. H2).  
 > They work fine for I2C, but **avoid strong external pull-ups / pull-downs**.  
 > Most BME280 breakouts already include I2C pull-ups.
-
-**Wiring diagram (add your image in repo):**  
-`![Wiring diagram - ESP32 SuperMini to BME280](assets/wiring-esp32-supermini-bme280.png)`
 
 ---
 
