@@ -32,8 +32,6 @@ Wiring below matches the YAML config (SDA=GPIO8, SCL=GPIO9):
 | **GND** | **GND** |
 | **SDA / SDI** | **GPIO8** |
 | **SCL / SCK** | **GPIO9** |
-| CSB | NC |
-| SDO | NC |
 
 **ESPHome I2C config used:**
 `i2c: { id: i2c_bme, sda: GPIO8, scl: GPIO9, frequency: 100kHz }`
