@@ -44,7 +44,7 @@ Wiring below matches the YAML config (SDA=GPIO8, SCL=GPIO9):
 ## 🧱 3D printed case
 
 MakerWorld enclosure (useful for compact builds):  
-https://makerworld.com/en/models/1554620-esp32-c6-mini-temperature-humidity-sensor-case?from=search#profileId-1633218
+https://makerworld.com/en/models/1554620-esp32-c6-mini-temperature-humidity-sensor-case
 
 ---
 
