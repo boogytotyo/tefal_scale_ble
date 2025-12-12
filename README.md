@@ -113,4 +113,12 @@ After flashing and connecting:
 
 ## 📄 License
 
-Choose your preferred license (e.g. MIT). PRs welcome for improvements.
+MIT License
+
+## 🤝 Contributing
+
+- PRs welcome:
+- board variants
+- better handshake / keepalive logic
+- additional sensors / filtering logic
+- improved wiring assets (SVG/PNG)
